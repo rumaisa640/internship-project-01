@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <title>room rent</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #f9f9f9;
+            font-family: "poppins";
+
+        }
+        .main1 .background{
+            background-image: url(city-urban-street-buildings-commercial-residential-structure-design-free-vector.jpg);
+            width: 100%;
+            height: 750px;
+            background-size: cover;
+        }
+        .main1 .heading1{
+            text-align: center;
+            padding: 50px 0px;
+        }
+
+.main1 .logo{
+    display: flex;
+    
+    align-items: center;
+    
+}
+
+.heading1 h1{
+    font-size: 54px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+
+.heading1 p{
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    padding: 60px 0px 30px 0px;
+    text-align: center;
+    font-weight: 500;
+}
+.heading1 button{
+    padding: 10px 25px;
+    font-size: 16px;
+    font-family: "poppins";
+    background-color:  #b5a7da;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.heading1 button:hover{
+    border-radius: 30px;
+    background-color: #BFB5DA;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
+.logo{
+    padding: 50px 25px 5px 100px;
+}
+.logo h1{
+    font-family: "poppins";
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    padding-left: 10px;
+}
+.logo i{
+    padding-right: 12px;
+    background-color: #D4ECEE;
+    padding: 10px;
+    border-radius: 50px;
+    font-size: 23px;
+    transition:0.5s;
+}
+.logo i:hover{
+    cursor: pointer;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
+/*main2*/
+
+.main2 .heading2{
+    text-align: center;
+    padding: 50px;
+}
+.main2 .heading2 h1{
+    font-size: 33px;
+    padding-bottom: 20px;
+    text-transform: capitalize;
+}
+.main2 .heading2 p{
+    font-size:14px;
+    text-transform: capitalize;
+    font-family: "poppins";
+    letter-spacing: 1px;
+    line-height: 23px;
+}
+.main2 .boxes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+}
+.boxes .box{
+    padding: 30px;
+    
+    border-radius: 20px;
+    margin: 30px;
+   background-color: #D4ECEE;
+   cursor: pointer;
+   transition: .5s;
+    
+}
+.boxes .box:hover{
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
+
+
+
+.boxes .box i {
+    font-size: 36px;
+    padding: 10px;
+    color: #b5a7da
+
+}
+.boxes .box:hover i{
+    color: #b5a7da;
+    cursor: pointer;
+}
+.boxes .box h3{
+    font-size: 20px;
+    font-family: "poppins";
+    text-transform: capitalize;
+    padding: 5px;
+}
+.boxes .box p{
+    font-size: 14px;
+    font-family: "poppins";
+    font-weight: 300;
+    color: rgb(91, 91, 91);
+    letter-spacing: 1px;
+}
+/*main3*/
+.main3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e6f7f9;
+    padding: 80px 0px;
+    margin: 60px 10px;
+    border-radius: 10px;
+}
+.main3 .heading3{
+    padding-left: 100px;
+}
+
+.main3 .heading3 h1{
+    font-size: 35px;
+    padding-bottom: 20px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+.main3 p{
+    width: 600px;
+    font-size: 14px;
+    font-family: "poppins";
+    font-weight: 300;
+    color: rgb(91, 91, 91);
+    letter-spacing: 1px;
+    padding-bottom: 25px;
+}
+
+.heading3 button{
+    padding: 10px 25px;
+    font-size: 16px;
+    font-family: "poppins";
+    background-color:  #b5a7da;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.heading3 button:hover{
+    border-radius: 30px;
+    background-color: #BFB5DA;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
+.main3 i{
+    font-size: 150px;
+    padding-right: 100px;
+    color: rgb(66, 66, 66);
+
+}
+
+/*main4*/
+.main4{
+background-image: url(Simple\ Professional\ Name\ Introduction\ LinkedIn\ Profile\ Picture\ \(3\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.main4 .mainhead{
+    text-align: center;
+    font-size: 26px;
+    text-transform: capitalize;
+
+}
+
+.box .image img{
+    width: 270px;
+    height: 230px;
+    border-radius: 25px;
+    border: 7px solid rgb(241, 241, 241);
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
+.main4 .box{
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    justify-content:space-evenly;
+}
+.main4 .box2{
+    padding-bottom: 100px;
+}
+
+.box .content {
+    width: 500px;
+}
+.box .content h1 {
+    padding-bottom: 13px;
+    font-family: "poppins";
+    text-transform: capitalize;
+    font-weight: 500;
+}
+.box .content p {
+   
+    font-family: "poppins";
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: rgb(91, 91, 91);
+
+}
+/*main5*/
+.main5{
+    background-color: #e6f7f9;
+}
+.main5 .boxes{
+    display: flex;
+    align-items: center;
+    font-family: "poppins";
+    padding: 30px;
+}
+.main5 .heading h1{
+    font-family: "poppins";
+    font-size: 26px;
+    font-weight: 500;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 20px;
+}
+.main5 .boxes h1{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.main5 p{
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: rgb(91, 91, 91);
+    margin-top: 5px;
+    line-height: 29px;
+}
+.main5 .boxes i{
+    font-size: 52px;
+    padding: 20px;
+    margin: 40px;
+    background-color: #f9f9f9;
+    color: #b5a7da;
+    border-radius: 100px;
+}
+.main5 .maincontent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main6{
+    text-align: center;
+    padding: 100px 50px;
+    background-image: url(city-urban-street-buildings-commercial-residential-structure-design-free-vector.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/*main6*/
+.main6 .heading h1{
+    font-size: 50px;
+    font-weight: 600;
+    text-transform: capitalize;
+    word-spacing: 3px;
+    padding-bottom: 30px;
+}
+.main6 .heading p{
+    color: rgb(91, 91, 91);
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    font-weight: 500;
+    font-size: 20px;
+}
+/*main7*/
+.main7{
+    text-align: center;
+    padding: 100px 50px 50px 50px;
+    background-color: #0A9C9F;
+    margin-top: 50px;
+    color: #FFFFFF;
+}
+.main7 .container .box{
+
+    background-color: #78C1C3;
+    margin: 10px;
+width: 210px;
+padding: 10px;
+border-radius: 5px;
+cursor: pointer;}
+
+
+.main7 .container .box i{
+    font-size: 58px;
+    padding: 20px;
+    
+}
+.main7 .container .box label{
+    font-size: 12px;
+    padding: 20px 20px 20px 0px;
+    
+}
+.main7 .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main7 .heading h1{
+    padding: 20px;
+    font-size: 35px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+/*main8*/
+.main8 {
+    text-align: center;
+    background-color: #0A9C9F;
+    color:white;
+    padding-bottom: 30px;
+}
+.main8 .heading h1{
+    padding: 10px;
+    font-size: 35px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.main8 .container p{
+    font-size: 16px;
+    letter-spacing: 1px;
+    word-spacing: 0.5px;
+    padding: 5px;
+    color: rgb(229, 229, 229);
+}
+.main8 input{
+    width: 400px;
+}
+/*main9*/
+.main9{
+    background-color: #0A9C9F;
+    color: white;
+    padding-bottom: 100px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.main9 .fullname{
+    display: flex;
+    
+}
+.main9 .fullname .name{
+    padding-right: 20px;
+}
+.main9 input{
+    padding: 10px;
+    background-color: #78C1C3;
+    border: none;
+    border-radius: 4px;
+}
+.main9 form{
+    padding-left: 22%;
+}
+.main9 .heading h1{
+    text-align: center;
+    padding: 30px;
+    font-size: 35px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+.main9 input[type=date]{
+    color: #FFFFFF;
+}
+.main9 input[type=submit]{
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #0A9C9F;
+    background-color: white;
+    font-weight: 600;
+    transition: 0.3s;
+cursor: pointer;
+}
+
+ .logos{
+    display: flex;
+    
+    align-items: center;
+    
+}
+/*footer*/
+footer{
+    padding: 50px;
+}
+footer i{
+    background-color: #D4ECEE;
+    padding: 17px;
+    border-radius: 50px;
+    font-size: 30px;
+    transition:0.5s;
+}
+footer h1{
+    font-family: "poppins";
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    padding-left: 10px;
+    color: rgb(91, 91, 91);
+
+}
+footer p{
+    font-size: 15px;
+    color: rgb(91, 91, 91);
+    padding: 20px 0px 0px 10px;
+    font-weight: 400;
+}
+    </style>
+    >
+<body>
+    <section class="main1">
+        <div class="background">
+            <div class="logo">
+                <div class="icon"> <i class="fa-solid fa-building-user"></i> </div>  
+                <div class="logohead">  
+                <h1>ROOMAZE</h1>
+                </div>
+                </div>
+            
+            <div class="heading1">
+                <h1>
+                    Looking for a new room?</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa tempore fuga laboriosam distinctio eum,<br> consectetur aperiam obcaecati, debitis provident.</p>
+                <button>what can $1000/mo get me</button>
+            </div>
+        </div>
+    </section>
+    <section class="main2">
+        <div class="heading2">
+            <h1>find your new room</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo deserunt officiis, <br>et placeat corrupti maxime blanditiis inventore culpa id eligendi?</p>
+        </div>
+        <div class="boxes">
+            <div class=" box box1" data-aos="fade-in"  data-aos-duration="500">
+                <i class="fa-solid fa-landmark"></i>
+                <h3>only curative apartment</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda unde, ipsa placeat ut magni ullam aperiam inventore quam fugit, dignissimos, odit nulla a autem atque error quis nemo rerum?</p>
+            </div>
+
+            <div class=" box box2" data-aos="fade-in" data-aos-duration="500">
+                <i class="fa-solid fa-landmark"></i>
+                <h3>only curative apartment</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda unde, ipsa placeat ut magni ullam aperiam inventore quam fugit, dignissimos, odit nulla a autem atque error quis nemo rerum?.</p>
+            </div>
+
+            <div class=" box box3" data-aos="fade-in" data-aos-duration="500">
+                <i class="fa-solid fa-landmark"></i>
+                <h3>only curative apartment</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda unde, ipsa placeat ut magni ullam aperiam inventore quam fugit, dignissimos, odit nulla a autem atque error quis nemo rerum?.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="main3">
+        <div class="heading3" data-aos="fade-right" data-aos-duration="1000">
+            <h1>no brokers fees. ever.</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque eum facilis tenetur explicabo. Ducimus autem ipsum magni commodi quam totam, repudiandae, nulla quasi laborum voluptatem odio harum delectus quis neque.</p>
+            <button>what can $1000/mo get me</button>
+        </div>
+        <div class="logoicon" data-aos="flip-left" data-aos-duration="1000">
+            <i class="fa-solid fa-building-circle-check"></i>
+        </div>
+    </section>
+
+
+    <section class="main4">
+        <div class="mainhead">
+            <h1>don't settle for any appartment?</h1>
+        </div>
+        <div class="box box1"  data-aos="fade-in" data-aos-duration="1000">
+            <div class="content">
+                <h1>roommate matcher</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur voluptatum excepturi laudantium amet corporis autem enim aut error velit tempora!</p>
+            </div>
+
+            <div class="image" >
+                <img src="room mate matcher.png" alt=""  >
+            </div>
+
+        </div>
+
+        <div class="box box2"  data-aos="fade-in" data-aos-duration="1500">
+            <div class="image" >
+                <img src="room mate matcher.png" alt=""  >
+            </div>
+
+            <div class="content"  >
+                <h1>roommate matcher</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur voluptatum excepturi laudantium amet corporis autem enim aut error velit tempora!</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="main5">
+        <div class="heading">
+            <h1>support for anything thats comes up</h1>
+        </div>
+        <div class="mainbox" data-aos="fade-in" data-aos-duration="1000">
+        <div class="maincontent"  >
+        <div class="content">
+            <div class="boxes" >
+                <div class="icon">
+                    <i class="fa-solid fa-couch"></i>
+                </div>
+                <div class="paragraph">
+                    <h1>don't have furniture</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Nam animi non facilis <br> modi error laudantium molestias saepe a?
+                    </p>
+                </div>
+                
+            </div>
+        </div>
+        <div class="content">
+            <div class="boxes">
+                <div class="icon">
+                    <i class="fa-regular fa-handshake"></i>
+                 </div>
+                <div class="paragraph">
+                    <h1>landlord mediation</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Nam animi non facilis <br> modi error laudantium molestias saep a?
+                    </p>
+                </div>
+                
+            </div>
+        </div>
+        </div>
+        <div class="maincontent" >
+            <div class="content">
+                <div class="boxes">
+                    <div class="icon">
+                        <i class="fa-solid fa-building-wheat"></i>                    </div>
+                    <div class="paragraph">
+                        <h1>swap at no extra cost</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Nam animi non facilis <br> modi error laudantium molestias saepe a?
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="content">
+                <div class="boxes">
+                    <div class="icon">
+                        <i class="fa-regular fa-gem"></i>                     </div>
+                    <div class="paragraph">
+                        <h1>find local services</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Nam animi non facilis <br> modi error laudantium molestias saep a?
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+            </div>
+            </div>
+    </section>
+
+    <section class="main6">
+        <div class="heading">
+            <h1>start here: what you can <br> get for under $1,000/mo?</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid  <br> nemo magnam ex maiores reprehenderit quasi repellat. Error ullam rerum ab.</p>
+        </div>
+    </section>
+
+    <section class="main7">
+        <div class="heading">
+            <h1>when are you looking to move?</h1>
+        </div>
+        <div class="container">
+            <div class="box" data-aos="fade-in" data-aos-duration="1000">
+                <i class="fa-solid fa-cart-flatbed-suitcase"></i><br>
+                <input type="radio" id="luggage" name="name" value="As soon as possible">
+                 <label for="luggage">As soon as possible</label>
+               </div>
+            <div class="box" data-aos="fade-in" data-aos-duration="1500">
+                <i class="fa-regular fa-calendar-check"></i><br>
+                <input type="radio" id="month" name="name" value="in a few month">
+                <label for="month">in a few month     </label>
+                        </div>
+            <div class="box" data-aos="fade-in" data-aos-duration="2000">
+                <i class="fa-solid fa-spinner"></i><br>
+                <input type="radio" id="google" name="name" value="just browsing">
+                <label for="google">just browsing     </label>
+                        </div>
+        </div>
+    </section>
+
+    <section class="main8">
+        <div class="heading">
+            <h1>what's your maximum monthly budget?</h1>
+        </div>
+        <div class="container">
+<p>Adjust the slider to your budget</p>
+
+<div class="slidecontainer">
+  <label for="">$500</label>
+  <input type="range" min="500" max="2000" value="50" class="slider" id="myRange">
+  <label for="">$2000+</label>
+
+  <p>$ <span id="demo"></span></p>
+</div>
+
+<script>
+var slider = document.getElementById("myRange");
+var output = document.getElementById("demo");
+output.innerHTML = slider.value;
+
+slider.oninput = function() {
+  output.innerHTML = this.value;
+}
+</script>
+</div>
+
+    </section>
+<section class="main9">
+    <div class="heading">
+        <h1>please fill in your details</h1>
+    </div>
+    <div class="container" data-aos="fade-right" data-aos-duration="1000">
+        <form action="">
+            <div class="fullname" style="padding-bottom: 20px;">
+                <div class="name" >
+            <label for="name">Name</label> <br>
+            <input type="text" id="name"  required style="width: 410px;height: 40px;"><br>
+            </div>
+
+            <div class="lname">
+            <label for="lname">last name</label><br>
+            <input type="text" id="lname" required style="width: 410px; height: 40px;">
+            </div>
+            </div>
+            
+            <label for="Email">Email</label><br>
+            <input type="email" id="Email" required style="width: 840px; height: 40px;"><br>
+            
+            <div class="fullname" style="padding-top: 20px;">
+                <div class="name" >
+            <label for="name">phone number</label> <br>
+            <input type="number" id="name" required style="width: 410px; height: 40px;"><br>
+            </div>
+
+            <div class="lname">
+            <label for="lname">date of birth</label><br>
+            <input type="date" id="lname" required style="width: 410px; height: 40px;">
+            </div>
+            </div>
+
+           
+<input type="submit">
+
+        </form>
+    </div>
+</section>
+<footer>
+    <div class="logos">
+        <div class="icons"> <i class="fa-solid fa-building-user"></i> </div>  
+        <div class="logoheads">  
+        <h1>ROOMAZE</h1>
+        </div>
+        </div>
+        <p>© 2024 Roomeze lnc.</p>
+</footer>
+
+<!--our aos data-->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init({
+        offset:300,
+       
+    });
+</script>
+</body>
+</html>
